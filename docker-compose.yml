@@ -1,0 +1,30 @@
+name: obdeleven-log-parser
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/OBDelevenLogParser.Api/Dockerfile
+    environment:
+      # Durable storage: the SQLite file lives inside the named volume below.
+      Storage__Provider: Sqlite
+      Storage__SqlitePath: /app/data/logs.db
+    volumes:
+      - logs-data:/app/data
+    ports:
+      # API directly, mirroring the dev workflow (http://localhost:5085).
+      - "5085:8080"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  logs-data:

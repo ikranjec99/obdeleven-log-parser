@@ -1,0 +1,11 @@
+<Solution>  
+  <Folder Name="/src/">  
+    <Project Path="src/OBDelevenLogParser.Api/OBDelevenLogParser.Api.csproj" />  
+    <Project Path="src/OBDelevenLogParser.Cli/OBDelevenLogParser.Cli.csproj" />  
+    <Project Path="src/OBDelevenLogParser.Core/OBDelevenLogParser.Core.csproj" />  
+  </Folder>  
+  <Folder Name="/tests/">  
+    <Project Path="tests/OBDelevenLogParser.Api.Tests/OBDelevenLogParser.Api.Tests.csproj" />  
+    <Project Path="tests/OBDelevenLogParser.Tests/OBDelevenLogParser.Tests.csproj" />  
+  </Folder>  
+</Solution>  

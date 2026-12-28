@@ -43,6 +43,7 @@ ScaffoldingReadMe.txt
 ~$*
 *~
 CodeCoverage/
+*.log
 
 # MSBuild Binary and Structured Log
 *.binlog
@@ -72,5 +73,20 @@ nunit-*.xml
 /dataSources/
 /dataSources.local.xml
 .DS_Store
-src/OBDelevenLogParser/.idea/
 OBDEleven_Log.json
+
+# Node / React front end (web/)
+web/node_modules/
+web/dist/
+npm-debug.log*
+
+# Local tooling scratch
+tools-node/
+npm-cache/
+
+# Local assistant/scratch material
+.unsloth_attachments/
+.idea/
+test_output.txt
+test-output.txt
+scratch_*
