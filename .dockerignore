@@ -1,0 +1,20 @@
+# Shared build context for both Docker images. Keeping node_modules, build
+# output and IDE/scratch folders out of the context keeps builds fast and
+# hermetic.
+.git
+.gitignore
+.idea
+.unsloth_attachments
+
+**/bin/
+**/obj/
+
+web/node_modules/
+web/dist/
+
+npm-cache/
+tools-node/
+docs/
+example/
+*.md
+OBDelevenLogParser.slnx
